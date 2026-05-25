@@ -1,0 +1,11 @@
+# Capturas y assets locales de desarrollo
+images/127.0.0.1_5500_index.html*.png
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
+node_modules/

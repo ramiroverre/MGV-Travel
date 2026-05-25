@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MGV Travel — Agencia de turismo en Mendoza, Argentina. Viajes al exterior con asesoría personalizada.">
+  <meta property="og:title" content="MGV Travel | Viajes al exterior desde Mendoza">
+  <meta property="og:description" content="Descubrí el mundo con MGV Travel. Europa, Caribe, Asia y más desde Mendoza, Argentina.">
+  <meta name="theme-color" content="#0B3D5C">
+  <title>MGV Travel | Viajes al exterior desde Mendoza</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <a href="#main" class="skip-link" data-i18n="skipLink">Ir al contenido</a>
+
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a href="#" class="nav__logo">
+        <span class="nav__logo-mark">MGV</span>
+        <span class="nav__logo-text">Travel</span>
+      </a>
+      <button type="button" class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" data-i18n-aria="navToggleAria">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+      <div class="nav__menu" id="navMenu">
+        <ul class="nav__links">
+          <li><a href="#destinos" class="nav__link" data-i18n="navDestinations">Destinos</a></li>
+          <li><a href="#galeria" class="nav__link" data-i18n="navGallery">Galería</a></li>
+          <li><a href="#resenas" class="nav__link" data-i18n="navReviews">Reseñas</a></li>
+          <li><a href="#nosotros" class="nav__link" data-i18n="navAbout">Nosotros</a></li>
+          <li><a href="#contacto" class="nav__link" data-i18n="navContact">Contacto</a></li>
+        </ul>
+        <div class="nav__actions">
+          <div class="lang-switch" role="group" aria-label="Idioma">
+            <button type="button" class="lang-switch__btn is-active" data-lang="es" aria-pressed="true">ES</button>
+            <span class="lang-switch__sep">|</span>
+            <button type="button" class="lang-switch__btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+          <a href="#contacto" class="btn btn--primary btn--sm" data-i18n="navCta">Cotizar viaje</a>
+        </div>
+      </div>
+    </nav>
+    <div class="nav__overlay" id="navOverlay" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="inicio" aria-labelledby="heroTitle">
+      <div class="hero__bg">
+        <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1920&q=80" alt="" width="1920" height="1080" fetchpriority="high">
+      </div>
+      <div class="hero__overlay"></div>
+      <div class="hero__content container">
+        <p class="hero__eyebrow reveal" data-i18n="heroEyebrow">Agencia de turismo · Mendoza, Argentina</p>
+        <h1 class="hero__title reveal" id="heroTitle" data-i18n="heroTitle">El mundo empieza en Mendoza</h1>
+        <p class="hero__subtitle reveal" data-i18n="heroSubtitle">Viajes al exterior con asesoría personalizada. Europa, Caribe, Asia y destinos que soñás, con salida desde tu ciudad.</p>
+        <div class="hero__ctas reveal">
+          <a href="#destinos" class="btn btn--primary btn--lg" data-i18n="heroCtaPrimary">Explorar destinos</a>
+          <a href="#contacto" class="btn btn--outline btn--lg" data-i18n="heroCtaSecondary">Hablar con un asesor</a>
+        </div>
+      </div>
+      <a href="#destinos" class="hero__scroll" data-i18n-aria="scrollDown" aria-label="Desplazarse hacia abajo">
+        <span class="hero__scroll-icon"></span>
+      </a>
+    </section>
+
+    <section class="section section--destinations" id="destinos" aria-labelledby="destinationsTitle">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label" data-i18n="destinationsLabel">Destinos</span>
+          <h2 class="section__title" id="destinationsTitle" data-i18n="destinationsTitle">Viajes que te van a enamorar</h2>
+          <p class="section__desc" data-i18n="destinationsDesc">Paquetes pensados para salir de Argentina con todo resuelto: vuelos, alojamiento y experiencias.</p>
+        </header>
+        <div class="destinations-grid reveal-stagger">
+          <article class="destination-card">
+            <div class="destination-card__image">
+              <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&q=80" alt="Torre Eiffel, París" width="600" height="400" loading="lazy">
+              <span class="destination-card__badge" data-i18n="badgeBestseller">Más vendido</span>
+            </div>
+            <div class="destination-card__body">
+              <h3 class="destination-card__title" data-i18n="destParis">París, Francia</h3>
+              <p class="destination-card__meta" data-i18n="destParisMeta">8 días · Europa</p>
+              <p class="destination-card__price"><span data-i18n="from">Desde</span> <strong>USD 1.890</strong></p>
+            </div>
+          </article>
+          <article class="destination-card">
+            <div class="destination-card__image">
+              <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600&q=80" alt="Playa en Punta Cana" width="600" height="400" loading="lazy">
+            </div>
+            <div class="destination-card__body">
+              <h3 class="destination-card__title" data-i18n="destPunta">Punta Cana, Caribe</h3>
+              <p class="destination-card__meta" data-i18n="destPuntaMeta">7 días · Todo incluido</p>
+              <p class="destination-card__price"><span data-i18n="from">Desde</span> <strong>USD 1.450</strong></p>
+            </div>
+          </article>
+          <article class="destination-card">
+            <div class="destination-card__image">
+              <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600&q=80" alt="Tokio, Japón" width="600" height="400" loading="lazy">
+            </div>
+            <div class="destination-card__body">
+              <h3 class="destination-card__title" data-i18n="destTokyo">Tokio, Japón</h3>
+              <p class="destination-card__meta" data-i18n="destTokyoMeta">12 días · Asia</p>
+              <p class="destination-card__price"><span data-i18n="from">Desde</span> <strong>USD 2.790</strong></p>
+            </div>
+          </article>
+          <article class="destination-card">
+            <div class="destination-card__image">
+              <img src="https://images.unsplash.com/photo-1526392060635-9d6019884377?w=600&q=80" alt="Patagonia argentina" width="600" height="400" loading="lazy">
+              <span class="destination-card__badge destination-card__badge--accent" data-i18n="badgeNew">Nuevo</span>
+            </div>
+            <div class="destination-card__body">
+              <h3 class="destination-card__title" data-i18n="destPatagonia">Patagonia Austral</h3>
+              <p class="destination-card__meta" data-i18n="destPatagoniaMeta">6 días · Naturaleza</p>
+              <p class="destination-card__price"><span data-i18n="from">Desde</span> <strong>USD 980</strong></p>
+            </div>
+          </article>
+          <article class="destination-card">
+            <div class="destination-card__image">
+              <img src="https://images.unsplash.com/photo-1514565131-fce0801e5785?w=600&q=80" alt="Manhattan, Nueva York" width="600" height="400" loading="lazy">
+            </div>
+            <div class="destination-card__body">
+              <h3 class="destination-card__title" data-i18n="destNyc">Nueva York, EE.UU.</h3>
+              <p class="destination-card__meta" data-i18n="destNycMeta">9 días · Norteamérica</p>
+              <p class="destination-card__price"><span data-i18n="from">Desde</span> <strong>USD 2.150</strong></p>
+            </div>
+          </article>
+          <article class="destination-card">
+            <div class="destination-card__image">
+              <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80" alt="Dubái, Emiratos Árabes" width="600" height="400" loading="lazy">
+            </div>
+            <div class="destination-card__body">
+              <h3 class="destination-card__title" data-i18n="destDubai">Dubái, Emiratos</h3>
+              <p class="destination-card__meta" data-i18n="destDubaiMeta">7 días · Medio Oriente</p>
+              <p class="destination-card__price"><span data-i18n="from">Desde</span> <strong>USD 1.990</strong></p>
+            </div>
+          </article>
+        </div>
+        <p class="section__note reveal" data-i18n="priceNote">* Precios orientativos. Consultá cotización actualizada con tu asesor.</p>
+      </div>
+    </section>
+
+    <section class="section section--gallery" id="galeria" aria-labelledby="galleryTitle">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label" data-i18n="galleryLabel">Galería</span>
+          <h2 class="section__title" id="galleryTitle" data-i18n="galleryTitle">Momentos que inspiran tu próximo viaje</h2>
+        </header>
+        <div class="gallery-grid reveal-stagger">
+          <button type="button" class="gallery-item" data-full="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1200&q=80" data-alt="Vista desde avión">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80" alt="Vista desde avión" width="400" height="300" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item gallery-item--tall" data-full="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=80" data-alt="Playa tropical">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400&q=80" alt="Playa tropical" width="400" height="500" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item" data-full="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&q=80" data-alt="Montañas">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=400&q=80" alt="Montañas" width="400" height="300" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item" data-full="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&q=80" data-alt="Lago y naturaleza">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&q=80" alt="Lago y naturaleza" width="400" height="300" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item gallery-item--wide" data-full="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1200&q=80" data-alt="Atardecer en la costa">
+            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600&q=80" alt="Atardecer en la costa" width="600" height="300" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item" data-full="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=1200&q=80" data-alt="Londres">
+            <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=400&q=80" alt="Londres" width="400" height="300" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item" data-full="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&q=80" data-alt="Alpes nevados">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&q=80" alt="Alpes nevados" width="400" height="300" loading="lazy">
+          </button>
+          <button type="button" class="gallery-item" data-full="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200&q=80" data-alt="Resort en la playa">
+            <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=400&q=80" alt="Resort en la playa" width="400" height="300" loading="lazy">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada" hidden>
+      <button type="button" class="lightbox__close" id="lightboxClose" aria-label="Cerrar">&times;</button>
+      <img class="lightbox__img" id="lightboxImg" src="" alt="">
+    </div>
+
+    <section class="section section--reviews" id="resenas" aria-labelledby="reviewsTitle">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label" data-i18n="reviewsLabel">Reseñas</span>
+          <h2 class="section__title" id="reviewsTitle" data-i18n="reviewsTitle">Lo que dicen nuestros viajeros</h2>
+        </header>
+        <div class="reviews-track reveal-stagger">
+          <blockquote class="review-card">
+            <div class="review-card__stars" aria-hidden="true">★★★★★</div>
+            <p class="review-card__text" data-i18n="review1Text">"Organizaron nuestra luna de miel a Europa sin estrés. Cada detalle estuvo impecable y el soporte por WhatsApp fue excelente."</p>
+            <footer class="review-card__author">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&q=80" alt="" width="48" height="48" loading="lazy">
+              <div>
+                <cite>María González</cite>
+                <span data-i18n="review1Loc">Mendoza, Argentina</span>
+              </div>
+            </footer>
+          </blockquote>
+          <blockquote class="review-card">
+            <div class="review-card__stars" aria-hidden="true">★★★★★</div>
+            <p class="review-card__text" data-i18n="review2Text">"Viajé solo a Tokio y me sentí acompañado en todo momento. Recomiendo MGV para quien quiere salir del país con confianza."</p>
+            <footer class="review-card__author">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&q=80" alt="" width="48" height="48" loading="lazy">
+              <div>
+                <cite>Lucas Fernández</cite>
+                <span data-i18n="review2Loc">Godoy Cruz, Mendoza</span>
+              </div>
+            </footer>
+          </blockquote>
+          <blockquote class="review-card review-card--featured">
+            <div class="review-card__stars" aria-hidden="true">★★★★★</div>
+            <p class="review-card__text" data-i18n="review3Text">"La mejor agencia de la zona. Precios claros, cuotas y un equipo que realmente conoce los destinos. Ya llevamos tres viajes con ellos."</p>
+            <footer class="review-card__author">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&q=80" alt="" width="48" height="48" loading="lazy">
+              <div>
+                <cite>Carolina Ruiz</cite>
+                <span data-i18n="review3Loc">Mendoza, Argentina</span>
+              </div>
+            </footer>
+          </blockquote>
+          <blockquote class="review-card">
+            <div class="review-card__stars" aria-hidden="true">★★★★★</div>
+            <p class="review-card__text" data-i18n="review4Text">"Nuestro viaje familiar a Punta Cana superó expectativas. Los chicos amaron la playa y nosotros la tranquilidad de tener todo coordinado."</p>
+            <footer class="review-card__author">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&q=80" alt="" width="48" height="48" loading="lazy">
+              <div>
+                <cite>Diego Martínez</cite>
+                <span data-i18n="review4Loc">San Rafael, Mendoza</span>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--about" id="nosotros" aria-labelledby="aboutTitle">
+      <div class="container about-grid">
+        <div class="about-content reveal">
+          <span class="section__label" data-i18n="aboutLabel">Quiénes somos</span>
+          <h2 class="section__title" id="aboutTitle" data-i18n="aboutTitle">Tu agencia en Mendoza para ver el mundo</h2>
+          <p data-i18n="aboutP1">En MGV Travel llevamos más de 12 años armando experiencias al exterior para familias, parejas y viajeros individuales desde Mendoza y toda la región.</p>
+          <p data-i18n="aboutP2">Somos especialistas en vuelos internacionales, paquetes combinados y viajes a medida. Te acompañamos antes, durante y después del viaje.</p>
+          <ul class="about-values">
+            <li data-i18n="aboutValue1">Confianza y transparencia en cada cotización</li>
+            <li data-i18n="aboutValue2">Precios claros y opciones de financiación</li>
+            <li data-i18n="aboutValue3">Acompañamiento 24/7 durante tu viaje</li>
+          </ul>
+          <a href="https://maps.google.com/?q=Mendoza,Argentina" class="about-location" target="_blank" rel="noopener noreferrer">
+            <span class="about-location__icon" aria-hidden="true">📍</span>
+            <span data-i18n="aboutLocation">Ciudad de Mendoza, Argentina</span>
+          </a>
+        </div>
+        <div class="about-image reveal">
+          <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=800&q=80" alt="Equipo de trabajo en oficina" width="800" height="600" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--contact" id="contacto" aria-labelledby="contactTitle">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label" data-i18n="contactLabel">Contacto</span>
+          <h2 class="section__title" id="contactTitle" data-i18n="contactTitle">Armamos tu próximo viaje</h2>
+          <p class="section__desc" data-i18n="contactDesc">Completá el formulario y un asesor te contactará en menos de 24 horas.</p>
+        </header>
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name" data-i18n="formName">Nombre completo</label>
+            <input type="text" id="name" name="name" required autocomplete="name" data-i18n-placeholder="formNamePlaceholder">
+            <span class="form-error" id="nameError" role="alert"></span>
+          </div>
+          <div class="form-group">
+            <label for="email" data-i18n="formEmail">Correo electrónico</label>
+            <input type="email" id="email" name="email" required autocomplete="email" data-i18n-placeholder="formEmailPlaceholder">
+            <span class="form-error" id="emailError" role="alert"></span>
+          </div>
+          <div class="form-group">
+            <label for="phone" data-i18n="formPhone">Teléfono <span class="optional" data-i18n="formOptional">(opcional)</span></label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" data-i18n-placeholder="formPhonePlaceholder">
+          </div>
+          <div class="form-group">
+            <label for="destination" data-i18n="formDestination">Destino de interés</label>
+            <select id="destination" name="destination" required>
+              <option value="" data-i18n="formSelectDefault">Seleccioná un destino</option>
+              <option value="paris" data-i18n="destParis">París, Francia</option>
+              <option value="punta" data-i18n="destPunta">Punta Cana, Caribe</option>
+              <option value="tokyo" data-i18n="destTokyo">Tokio, Japón</option>
+              <option value="patagonia" data-i18n="destPatagonia">Patagonia Austral</option>
+              <option value="nyc" data-i18n="destNyc">Nueva York, EE.UU.</option>
+              <option value="dubai" data-i18n="destDubai">Dubái, Emiratos</option>
+              <option value="other" data-i18n="formOther">Otro destino</option>
+            </select>
+            <span class="form-error" id="destinationError" role="alert"></span>
+          </div>
+          <div class="form-group form-group--full">
+            <label for="message" data-i18n="formMessage">Mensaje</label>
+            <textarea id="message" name="message" rows="4" required minlength="20" data-i18n-placeholder="formMessagePlaceholder"></textarea>
+            <span class="form-error" id="messageError" role="alert"></span>
+          </div>
+          <div class="form-group form-group--full form-group--checkbox">
+            <input type="checkbox" id="privacy" name="privacy" required>
+            <label for="privacy" data-i18n="formPrivacy">Acepto que MGV Travel use mis datos para contactarme sobre mi consulta.</label>
+            <span class="form-error" id="privacyError" role="alert"></span>
+          </div>
+          <button type="submit" class="btn btn--primary btn--lg" data-i18n="formSubmit">Enviar consulta</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#" class="footer__logo">
+          <span class="nav__logo-mark">MGV</span>
+          <span class="nav__logo-text">Travel</span>
+        </a>
+        <p data-i18n="footerDesc">Viajes al exterior desde Mendoza. Experiencias únicas con el respaldo de quienes conocen cada destino.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram" class="footer__social-link">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="#" aria-label="WhatsApp" class="footer__social-link">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook" class="footer__social-link">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer__links">
+        <h3 data-i18n="footerLinksTitle">Enlaces</h3>
+        <ul>
+          <li><a href="#destinos" data-i18n="navDestinations">Destinos</a></li>
+          <li><a href="#galeria" data-i18n="navGallery">Galería</a></li>
+          <li><a href="#resenas" data-i18n="navReviews">Reseñas</a></li>
+          <li><a href="#nosotros" data-i18n="navAbout">Nosotros</a></li>
+          <li><a href="#contacto" data-i18n="navContact">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer__contact">
+        <h3 data-i18n="footerContactTitle">Contacto</h3>
+        <ul>
+          <li><a href="mailto:hola@mgvtravel.com">hola@mgvtravel.com</a></li>
+          <li><a href="tel:+542610000000">+54 261 000 0000</a></li>
+          <li data-i18n="footerAddress">Ciudad de Mendoza, Argentina</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom container">
+      <p data-i18n="footerCopyright">© 2026 MGV Travel · Mendoza, Argentina</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <p data-i18n="formSuccess">¡Gracias! Te contactaremos pronto.</p>
+  </div>
+
+  <script src="js/i18n.js" defer></script>
+  <script src="js/nav.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/form.js" defer></script>
+  <script src="js/gallery.js" defer></script>
+</body>
+</html>
